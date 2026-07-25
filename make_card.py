@@ -13,7 +13,7 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 # ---------------- content ----------------
-CARD_TYPE = "code"          # "code" | "concept"
+CARD_TYPE = "concept"          # "code" | "concept"
 
 # ---- code mode ----
 HEADLINE = "Reorder any layout,\nnot just List"
@@ -33,12 +33,12 @@ CODE = '''struct StickerGrid: View {
 }'''
 
 # ---- concept mode ----
-C_KICKER    = "iOS ARCHITECTURE"
-C_HEADLINE  = "Ship faster.\nBreak nothing."
+C_KICKER    = "APP STORE POLICY"
+C_HEADLINE  = "Got a feed?\nYou're 13+ now"
 C_TAKEAWAYS = [
-    "Feature flags beat release branches",
-    "Modularize by feature, not by layer",
-    "A slow CI is a product decision",
+    "Any UGC feed = automatic 13+ rating",
+    "Required on every submission from Sept",
+    "Disable for <13 to skip the flag",
 ]
 
 AUTHOR  = "Erkin Azizi"
