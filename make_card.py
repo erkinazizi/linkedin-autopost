@@ -13,23 +13,21 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 # ---------------- content ----------------
-CARD_TYPE = "concept"          # "code" | "concept"
+CARD_TYPE = "code"          # "code" | "concept"
 
 # ---- code mode ----
-HEADLINE = "Reorder any layout,\nnot just List"
-FILENAME = "StickerGrid.swift"
-CODE = '''struct StickerGrid: View {
-    @State private var items: [Sticker] = []
-
-    var body: some View {
-        LazyVGrid(columns: cols) {
-            ForEach(items) { StickerView($0) }
-                .reorderable()
-        }
-        .reorderContainer(for: Sticker.self) {
-            $0.apply(to: &items)
-        }
+HEADLINE = "Async work finally\ngets a deadline"
+FILENAME = "ProfileLoader.swift"
+CODE = '''func loadProfile(id: String) async throws -> Profile {
+    try await withDeadline(.now + .seconds(3)) {
+        try await api.fetchProfile(id)
     }
+}
+
+do {
+    let profile = try await loadProfile(id: "42")
+} catch is CancellationError {
+    showTimeoutBanner()
 }'''
 
 # ---- concept mode ----
