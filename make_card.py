@@ -13,7 +13,7 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 # ---------------- content ----------------
-CARD_TYPE = "code"          # "code" | "concept"
+CARD_TYPE = "concept"       # "code" | "concept"
 
 # ---- code mode ----
 HEADLINE = "Async work finally\ngets a deadline"
@@ -31,12 +31,12 @@ do {
 }'''
 
 # ---- concept mode ----
-C_KICKER    = "APP STORE POLICY"
-C_HEADLINE  = "Got a feed?\nYou're 13+ now"
+C_KICKER    = "XCODE 26.6"
+C_HEADLINE  = "Pick your AI,\nnot ours"
 C_TAKEAWAYS = [
-    "Any UGC feed = automatic 13+ rating",
-    "Required on every submission from Sept",
-    "Disable for <13 to skip the flag",
+    "Gemini joins Claude & Codex in Xcode",
+    "New Agent Client Protocol (ACP) added",
+    "No lock-in — pick any AI vendor",
 ]
 
 AUTHOR  = "Erkin Azizi"
