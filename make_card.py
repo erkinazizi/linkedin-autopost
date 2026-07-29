@@ -13,21 +13,19 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 # ---------------- content ----------------
-CARD_TYPE = "concept"       # "code" | "concept"
+CARD_TYPE = "code"       # "code" | "concept"
 
 # ---- code mode ----
-HEADLINE = "Async work finally\ngets a deadline"
-FILENAME = "ProfileLoader.swift"
-CODE = '''func loadProfile(id: String) async throws -> Profile {
-    try await withDeadline(.now + .seconds(3)) {
-        try await api.fetchProfile(id)
-    }
-}
+HEADLINE = "@State finally\ninits only once"
+FILENAME = "ProfileView.swift"
+CODE = '''struct ProfileView: View {
+    // Xcode 27: init runs once,
+    // even if the struct rebuilds
+    @State private var model = ProfileModel()
 
-do {
-    let profile = try await loadProfile(id: "42")
-} catch is CancellationError {
-    showTimeoutBanner()
+    var body: some View {
+        Text(model.name)
+    }
 }'''
 
 # ---- concept mode ----

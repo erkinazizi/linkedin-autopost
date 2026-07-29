@@ -7,3 +7,4 @@ Format: `YYYY-MM-DD | Topic | Card type | One-line summary`
 2026-07-25 | App Store Connect's new "social media capabilities" age rating question (mandatory Sept 2026) | concept | Any app with a UGC feed now gets flagged 13+ unless disabled for under-13 users.
 2026-07-26 | Swift's withDeadline (SE-0526, Swift 6.3) | code | New structured-concurrency API gives async work a composable absolute deadline, cancelling on timeout with CancellationError(.deadlineExpired).
 2026-07-28 | Xcode 26.6 adds Google Gemini + Agent Client Protocol (ACP) | concept | Xcode now supports Gemini alongside Claude and Codex via a standardized ACP interface, positioning the IDE as AI-vendor-neutral.
+2026-07-29 | @State becomes a compiler macro in Xcode 27 | code | Lazy initial-value evaluation means an @Observable model's init() now runs exactly once, even when the view struct is recreated.
