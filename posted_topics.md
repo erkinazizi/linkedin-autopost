@@ -8,3 +8,4 @@ Format: `YYYY-MM-DD | Topic | Card type | One-line summary`
 2026-07-26 | Swift's withDeadline (SE-0526, Swift 6.3) | code | New structured-concurrency API gives async work a composable absolute deadline, cancelling on timeout with CancellationError(.deadlineExpired).
 2026-07-28 | Xcode 26.6 adds Google Gemini + Agent Client Protocol (ACP) | concept | Xcode now supports Gemini alongside Claude and Codex via a standardized ACP interface, positioning the IDE as AI-vendor-neutral.
 2026-07-29 | @State becomes a compiler macro in Xcode 27 | code | Lazy initial-value evaluation means an @Observable model's init() now runs exactly once, even when the view struct is recreated.
+2026-07-30 | Apple Upgrade device-leasing program with Klarna (launched July 28, 2026) | concept | Apple retired its in-house iPhone Upgrade Program for a Klarna-backed lease covering iPhone/Mac/iPad/Watch, outsourcing credit risk while potentially speeding hardware/OS churn.

@@ -13,7 +13,7 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 # ---------------- content ----------------
-CARD_TYPE = "code"       # "code" | "concept"
+CARD_TYPE = "concept"       # "code" | "concept"
 
 # ---- code mode ----
 HEADLINE = "@State finally\ninits only once"
@@ -29,12 +29,12 @@ CODE = '''struct ProfileView: View {
 }'''
 
 # ---- concept mode ----
-C_KICKER    = "XCODE 26.6"
-C_HEADLINE  = "Pick your AI,\nnot ours"
+C_KICKER    = "APPLE UPGRADE"
+C_HEADLINE  = "Own nothing.\nLease forever."
 C_TAKEAWAYS = [
-    "Gemini joins Claude & Codex in Xcode",
-    "New Agent Client Protocol (ACP) added",
-    "No lock-in — pick any AI vendor",
+    "iPhone, Mac, iPad now lease-only via Klarna",
+    "Faster device churn = faster OS/API adoption",
+    "Apple hands the credit risk to a fintech",
 ]
 
 AUTHOR  = "Erkin Azizi"
