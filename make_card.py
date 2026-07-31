@@ -13,20 +13,24 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 # ---------------- content ----------------
-CARD_TYPE = "concept"       # "code" | "concept"
+CARD_TYPE = "code"       # "code" | "concept"
 
 # ---- code mode ----
-HEADLINE = "@State finally\ninits only once"
-FILENAME = "ProfileView.swift"
-CODE = '''struct ProfileView: View {
-    // Xcode 27: init runs once,
-    // even if the struct rebuilds
-    @State private var model = ProfileModel()
-
-    var body: some View {
-        Text(model.name)
+HEADLINE = "Swipe actions\nescape List"
+FILENAME = "FeedView.swift"
+CODE = '''ScrollView {
+    LazyVStack {
+        ForEach(items) { item in
+            ItemRow(item)
+                .swipeActions(edge: .trailing) {
+                    Button("Delete", role: .destructive) {
+                        delete(item)
+                    }
+                }
+        }
     }
-}'''
+}
+.swipeActionsContainer()'''
 
 # ---- concept mode ----
 C_KICKER    = "APPLE UPGRADE"
