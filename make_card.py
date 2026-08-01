@@ -13,7 +13,7 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 # ---------------- content ----------------
-CARD_TYPE = "code"       # "code" | "concept"
+CARD_TYPE = "concept"       # "code" | "concept"
 
 # ---- code mode ----
 HEADLINE = "Swipe actions\nescape List"
@@ -33,12 +33,12 @@ CODE = '''ScrollView {
 .swipeActionsContainer()'''
 
 # ---- concept mode ----
-C_KICKER    = "APPLE UPGRADE"
-C_HEADLINE  = "Own nothing.\nLease forever."
+C_KICKER    = "CEO TRANSITION"
+C_HEADLINE  = "Cook steps down.\nTernus steps up."
 C_TAKEAWAYS = [
-    "iPhone, Mac, iPad now lease-only via Klarna",
-    "Faster device churn = faster OS/API adoption",
-    "Apple hands the credit risk to a fintech",
+    "25-year hardware chief becomes CEO",
+    "Cook stays on as executive chairman",
+    "Handoff lands amid AI supply crunch",
 ]
 
 AUTHOR  = "Erkin Azizi"
