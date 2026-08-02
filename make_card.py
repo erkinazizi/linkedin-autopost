@@ -13,24 +13,23 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 # ---------------- content ----------------
-CARD_TYPE = "concept"       # "code" | "concept"
+CARD_TYPE = "code"       # "code" | "concept"
 
 # ---- code mode ----
-HEADLINE = "Swipe actions\nescape List"
-FILENAME = "FeedView.swift"
-CODE = '''ScrollView {
-    LazyVStack {
-        ForEach(items) { item in
-            ItemRow(item)
-                .swipeActions(edge: .trailing) {
-                    Button("Delete", role: .destructive) {
-                        delete(item)
-                    }
-                }
-        }
-    }
+HEADLINE = "AsyncImage now\ncaches by default"
+FILENAME = "AvatarView.swift"
+CODE = '''AsyncImage(url: avatarURL) { image in
+    image
+        .resizable()
+        .aspectRatio(contentMode: .fill)
+} placeholder: {
+    ProgressView()
 }
-.swipeActionsContainer()'''
+.frame(width: 44, height: 44)
+.clipShape(Circle())
+// iOS 27: honors Cache-Control
+// and ETag automatically —
+// no extra code needed.'''
 
 # ---- concept mode ----
 C_KICKER    = "CEO TRANSITION"
