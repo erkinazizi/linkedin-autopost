@@ -13,7 +13,7 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 # ---------------- content ----------------
-CARD_TYPE = "code"       # "code" | "concept"
+CARD_TYPE = "concept"    # "code" | "concept"
 
 # ---- code mode ----
 HEADLINE = "AsyncImage now\ncaches by default"
@@ -32,12 +32,12 @@ CODE = '''AsyncImage(url: avatarURL) { image in
 // no extra code needed.'''
 
 # ---- concept mode ----
-C_KICKER    = "CEO TRANSITION"
-C_HEADLINE  = "Cook steps down.\nTernus steps up."
+C_KICKER    = "APP STORE"
+C_HEADLINE  = "Fake wallet.\nReal lawsuit."
 C_TAKEAWAYS = [
-    "25-year hardware chief becomes CEO",
-    "Cook stays on as executive chairman",
-    "Handoff lands amid AI supply crunch",
+    "Fake app ranked in Apple's own picks",
+    "Stayed live after $875K theft report",
+    "App Store trust now a legal question",
 ]
 
 AUTHOR  = "Erkin Azizi"
