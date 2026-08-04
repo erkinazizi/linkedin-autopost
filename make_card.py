@@ -13,23 +13,25 @@ import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 # ---------------- content ----------------
-CARD_TYPE = "concept"    # "code" | "concept"
+CARD_TYPE = "code"    # "code" | "concept"
 
 # ---- code mode ----
-HEADLINE = "AsyncImage now\ncaches by default"
-FILENAME = "AvatarView.swift"
-CODE = '''AsyncImage(url: avatarURL) { image in
-    image
-        .resizable()
-        .aspectRatio(contentMode: .fill)
-} placeholder: {
-    ProgressView()
+HEADLINE = "Your toolbar\nnow triages itself"
+FILENAME = "DetailToolbar.swift"
+CODE = '''.toolbar {
+    ToolbarItem(placement: .topBarPinnedTrailing) {
+        ShareLink(item: url)
+    }
+    ToolbarItem { StarButton() }
+        .visibilityPriority(.high)
+    ToolbarOverflowMenu {
+        Button("Duplicate") { }
+        Button("Print") { }
+    }
 }
-.frame(width: 44, height: 44)
-.clipShape(Circle())
-// iOS 27: honors Cache-Control
-// and ETag automatically —
-// no extra code needed.'''
+// iOS 27: overflow fills first —
+// pinned + high-priority items
+// are the last to get bumped.'''
 
 # ---- concept mode ----
 C_KICKER    = "APP STORE"
